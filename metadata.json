@@ -1,0 +1,8 @@
+{
+  "name": "수업용 두더지 게임",
+  "description": "수업 시간에 재미있게 단어를 구분하여 학습할 수 있는 맞춤형 두더지 게임입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
